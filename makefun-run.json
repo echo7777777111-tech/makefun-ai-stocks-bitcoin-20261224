@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "bounty_url": "https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b",
+  "repository": "echo7777777111-tech/makefun-ai-stocks-bitcoin-20261224",
+  "command": "python3 main.py",
+  "entry_file": "entry.txt",
+  "output": "AI stocks win the next year: Bitcoin needs believers, but AI sells picks and shovels to every believer, skeptic, and boardroom with a budget.",
+  "output_characters": 141,
+  "ran_at": "2026-12-23T10:00:43+08:00",
+  "result": "success"
+}
